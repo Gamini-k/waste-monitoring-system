@@ -1,0 +1,11 @@
+{
+  "name": "public-waste-collection-monitoring-root",
+  "private": true,
+  "workspaces": [
+    "Public-Waste-Project2"
+  ],
+  "scripts": {
+    "start": "npm --workspace Public-Waste-Project2 start",
+    "dev": "npm --workspace Public-Waste-Project2 run dev"
+  }
+}
